@@ -1,0 +1,8 @@
+<!-- OGP用プレースホルダー：1200x630のPNG/JPG（実写真+ロゴ）に差し替え推奨 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="デイズ不動産">
+  <rect width="1200" height="630" fill="#1f3a5f"/>
+  <rect x="40" y="40" width="1120" height="550" rx="14" fill="none" stroke="#a9854f" stroke-width="2"/>
+  <text x="600" y="270" text-anchor="middle" font-family="serif" font-size="76" fill="#ffffff" font-weight="bold">千歳烏山の不動産売却なら</text>
+  <text x="600" y="380" text-anchor="middle" font-family="serif" font-size="92" fill="#a9854f" font-weight="bold">デイズ不動産</text>
+  <text x="600" y="470" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#e3ddd2">無料査定・売却のご相談</text>
+</svg>

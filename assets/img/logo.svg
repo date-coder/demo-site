@@ -1,0 +1,7 @@
+<!-- ロゴ：支給画像に差し替えてください（暫定ロゴ） -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="デイズ不動産 ロゴ">
+  <rect x="2" y="2" width="76" height="76" rx="10" fill="#1f3a5f"/>
+  <path d="M22 56V24h12c10 0 16 6 16 16s-6 16-16 16H22z" fill="none" stroke="#a9854f" stroke-width="4"/>
+  <circle cx="56" cy="26" r="4" fill="#a9854f"/>
+  <text x="40" y="72" text-anchor="middle" font-family="serif" font-size="9" fill="#f6f4ee" letter-spacing="1">DAYS</text>
+</svg>

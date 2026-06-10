@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://days-fudosan.example.com/</loc><lastmod>2026-06-01</lastmod><priority>1.0</priority></url>
+  <url><loc>https://days-fudosan.example.com/satei/</loc><lastmod>2026-06-01</lastmod><priority>1.0</priority></url>
+  <url><loc>https://days-fudosan.example.com/sell/</loc><lastmod>2026-06-01</lastmod><priority>0.9</priority></url>
+  <url><loc>https://days-fudosan.example.com/sell/flow/</loc><lastmod>2026-06-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://days-fudosan.example.com/sell/cases/</loc><lastmod>2026-06-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://days-fudosan.example.com/reasons/</loc><lastmod>2026-06-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://days-fudosan.example.com/agent/</loc><lastmod>2026-06-01</lastmod><priority>0.9</priority></url>
+  <url><loc>https://days-fudosan.example.com/company/</loc><lastmod>2026-06-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://days-fudosan.example.com/voice/</loc><lastmod>2026-06-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://days-fudosan.example.com/area/</loc><lastmod>2026-06-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://days-fudosan.example.com/area/info/</loc><lastmod>2026-06-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://days-fudosan.example.com/area/mansion/</loc><lastmod>2026-06-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://days-fudosan.example.com/column/</loc><lastmod>2026-06-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://days-fudosan.example.com/column/chitosekarasuyama-soba/</loc><lastmod>2026-06-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://days-fudosan.example.com/buy/</loc><lastmod>2026-06-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://days-fudosan.example.com/contact/</loc><lastmod>2026-06-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://days-fudosan.example.com/faq/</loc><lastmod>2026-06-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://days-fudosan.example.com/privacy/</loc><lastmod>2026-06-01</lastmod><priority>0.3</priority></url>
+</urlset>

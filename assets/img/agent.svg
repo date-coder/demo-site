@@ -1,0 +1,7 @@
+<!-- 代表 伊達祐貴 顔写真プレースホルダー：実写真（縦長 4:5 程度）に差し替えてください -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720" role="img" aria-label="代表 伊達祐貴 顔写真（差し替え予定）">
+  <rect width="600" height="720" fill="#ece6da"/>
+  <circle cx="300" cy="280" r="120" fill="#cdc4b1"/>
+  <path d="M120 660c0-110 80-190 180-190s180 80 180 190z" fill="#cdc4b1"/>
+  <text x="300" y="700" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#1f3a5f">顔写真（差し替え予定）</text>
+</svg>

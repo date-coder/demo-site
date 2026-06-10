@@ -1,0 +1,11 @@
+<!-- ヒーロー画像プレースホルダー：千歳烏山の街並み等の実写真に差し替えてください -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="千歳烏山の街並みイメージ（差し替え予定）">
+  <rect width="800" height="600" fill="#dfe6ee"/>
+  <rect y="380" width="800" height="220" fill="#cfd8e2"/>
+  <rect x="80" y="220" width="120" height="200" fill="#b9c4d1"/>
+  <rect x="230" y="160" width="140" height="260" fill="#aab7c6"/>
+  <rect x="400" y="250" width="110" height="170" fill="#b9c4d1"/>
+  <rect x="540" y="190" width="150" height="230" fill="#aab7c6"/>
+  <circle cx="660" cy="120" r="44" fill="#e9d9b8"/>
+  <text x="400" y="540" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#1f3a5f">千歳烏山の街並み（差し替え予定）</text>
+</svg>

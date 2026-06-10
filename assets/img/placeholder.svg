@@ -1,0 +1,8 @@
+<!-- 汎用プレースホルダー：適切な実写真に差し替えてください -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="画像（差し替え予定）">
+  <rect width="800" height="600" fill="#ece6da"/>
+  <rect x="20" y="20" width="760" height="560" fill="none" stroke="#cdc4b1" stroke-width="3" stroke-dasharray="14 10"/>
+  <path d="M250 420l120-150 90 110 70-80 120 120z" fill="#cdc4b1"/>
+  <circle cx="300" cy="230" r="46" fill="#d8cfbb"/>
+  <text x="400" y="540" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#1f3a5f">画像（差し替え予定）</text>
+</svg>

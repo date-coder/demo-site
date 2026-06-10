@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://days-fudosan.example.com/sitemap.xml
